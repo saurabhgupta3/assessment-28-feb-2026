@@ -282,7 +282,7 @@ class CarRepository {
 	}
 
 }
-public class SteamQuest {
+public class SteamQues {
 	public static void main(String[] args) {
 		List<Owner> owner = CarRepository.owners;
 		List<Car> cars = CarRepository.cars;
