@@ -300,8 +300,11 @@ public class SteamQues {
 		
 		
 		Map<String, Integer> mp = new HashMap<>();
-		for(Owner person : owner) {
-			mp.put(person.getName(), person.getCars().size());
+		List<Integer> sizes = owner.stream()
+        	.map(person -> person.getCars() == null ? 0 : person.getCars().size())
+        	.toList();
+		for (int i = 0; i < owner.size(); i++) {
+    		mp.put(owner.get(i).getName(), sizes.get(i));
 		}
 		
 		//THIRD QUESTION
